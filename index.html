@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+<meta name="theme-color" content="#F3F6FA" />
+<meta name="description" content="Hospital Triage: a fictional emergency department idle simulation game." />
+<link rel="manifest" href="/manifest.webmanifest" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-title" content="Hospital Triage" />
+<title>Hospital Triage</title>
+<script>
+try{var j=JSON.parse(localStorage.getItem('hospitaltriage.save.v1')||'null');var st=j&&j.state;var t=(st&&st.settings&&st.settings.theme)||'system';var d=t==='dark'||(t==='system'&&window.matchMedia('(prefers-color-scheme: dark)').matches);document.documentElement.dataset.theme=d?'dark':'light'}catch(e){document.documentElement.dataset.theme='light'}
+</script>
+<style>html[data-theme=dark],html[data-theme=dark] body{background:#23272E}html,body{background:#F3F6FA;margin:0}html[data-theme=dark] body{background:#23272E}</style>
+</head>
+<body>
+<div id="root"></div>
+<script type="module" src="/src/main.jsx"></script>
+</body>
+</html>

@@ -1,0 +1,2 @@
+export const FIRST = ['Avery','Jordan','Maya','Noah','Lena','Omar','Priya','Mateo','Ingrid','Kenji','Amara','Luca','Sofia','Elias','Nadia','Theo','Yara','Felix','Mina','Hugo','Zara','Dev','Clara','Ravi','Esme','Tomas','Aiko','Bruno','Leila','Cyrus']
+export const LAST = ['Alder','Brooks','Castillo','Dalton','Everett','Fairfax','Garza','Hollis','Ibarra','Jensen','Kovac','Lindqvist','Moreau','Nakamura','Okafor','Pruitt','Quintero','Rowan','Sato','Thorne','Underhill','Vance','Whitlock','Xu','Yilmaz','Zeller']
